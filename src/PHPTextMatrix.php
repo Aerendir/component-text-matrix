@@ -201,7 +201,7 @@ final class PHPTextMatrix
                     'The number of columns mismatches. First row has %s columns while column %s has %s.',
                     $numberOfColumns,
                     \key($row),
-                    $found
+                    $found,
                 );
                 $this->errors[] = $message;
             }
